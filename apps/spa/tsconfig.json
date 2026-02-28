@@ -1,0 +1,41 @@
+{
+  "extends": "@workspace/typescript-config/react.json",
+  "compilerOptions": {
+    "paths": {
+      "react": [
+        "./node_modules/@types/react"
+      ],
+      "*": ["./*"],
+      "@/*": [
+        "./src/*"
+      ],
+      "@workspace/core/*": [
+        "../../packages/core/src/*"
+      ]
+    },
+    "resolveJsonModule": true,
+    "types": [
+      "vite/client"
+    ]
+  },
+  "references": [
+    {
+      "path": "./tsconfig.node.json"
+    }
+  ],
+  "include": [
+    "**/*.js",
+    "**/*.jsx",
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.json"
+  ],
+  "exclude": [
+    "node_modules",
+    "dev-dist",
+    "dist",
+    "vite.config.*",
+    "playwright.config.*",
+    "pwa-assets.config.*"
+  ]
+}
