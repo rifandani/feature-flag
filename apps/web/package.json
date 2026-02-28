@@ -43,7 +43,7 @@
     "@opentelemetry/api-logs": "0.212.0",
     "@opentelemetry/exporter-logs-otlp-http": "0.212.0",
     "@opentelemetry/exporter-metrics-otlp-http": "0.212.0",
-    "@opentelemetry/instrumentation-dns": "0.54.0",
+    "@opentelemetry/instrumentation-dns": "0.55.0",
     "@opentelemetry/instrumentation-http": "0.212.0",
     "@opentelemetry/instrumentation-net": "0.55.0",
     "@opentelemetry/instrumentation-pg": "0.63.0",
